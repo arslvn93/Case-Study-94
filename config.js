@@ -18,10 +18,10 @@ const config = {
     ],
     "companyName": "Roccasalva & Co",
     "mainCTAButtonText": "Book A Discovery Call",
-    "mainCTAButtonURL": "#contact",
+    "mainCTAButtonURL": "https://go.yourhomebase.ca/rickbookacall",
     "primaryColor": "#e3c379",
     "accentColor": "#d9c6a2",
-    "facebookPixelId": ""
+    "facebookPixelId": "1437870807350352"
   },
   "header": {
     "tag": "CASE STUDY",
@@ -122,7 +122,7 @@ const config = {
   "footer": {
     "privacyPolicy": {
       "text": "Privacy Policy",
-      "href": "https://istreetrealty.ca/privacy-policy/"
+      "href": "https://roccasalva.co/privacy-policy"
     },
     "logo": {
       "src": "https://salesgeniusportal.s3.ca-central-1.amazonaws.com/istreet-realty-group/profile/1779990961304-4F255BBD-7E78-4D67-9BFB-675A94665BAF.png"
